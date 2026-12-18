@@ -1,0 +1,9 @@
+{
+  "name": "Hide Onboarding Checklist",
+  "description": "Hides Spotify's \"Getting started\" onboarding checklist: the progress button in the top bar, its menu, the home shelf and the progress snackbar.",
+  "preview": "preview.png",
+  "main": "hideOnboardingChecklist.js",
+  "readme": "README.md",
+  "authors": [{ "name": "OkilSaber", "url": "https://github.com/OkilSaber" }],
+  "tags": ["onboarding", "cleanup", "ui"]
+}
